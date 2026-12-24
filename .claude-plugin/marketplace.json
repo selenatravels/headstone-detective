@@ -1,0 +1,14 @@
+{
+  "name": "headstone-detective-tools",
+  "description": "Free genealogy tools for Claude: turn a headstone photo into sourced research.",
+  "owner": {
+    "name": "Selena Franklin"
+  },
+  "plugins": [
+    {
+      "name": "headstone-detective",
+      "source": "./plugins/headstone-detective",
+      "description": "Read a headstone photo, check it against free vital records and Find a Grave, and write Evidence Explained-style citations."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "headstone-detective",
+  "displayName": "Headstone Detective",
+  "description": "Read a headstone photo, check it against free vital records and Find a Grave, and write Evidence Explained-style citations.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Selena Franklin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "family history",
+    "headstone",
+    "cemetery",
+    "vital records"
+  ]
+}
