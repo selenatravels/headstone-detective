@@ -41,7 +41,7 @@ in to your own accounts; Claude never asks for your passwords.
 
 ## Install on claude.ai or the Claude desktop app (easiest)
 
-1. Download `headstone-detective.zip` from the Releases page (https://github.com/selenatravels/headstone-detective/releases). Don't unzip it.
+1. Download the latest `headstone-detective-vX.Y.Z.zip` from the [Releases page](https://github.com/selenatravels/headstone-detective/releases). Don't unzip it.
 2. Make sure code execution is turned on in your Claude settings.
 3. Go to **Customize > Skills** (https://claude.ai/customize/skills) and add
    the skill by uploading the zip.
@@ -96,9 +96,11 @@ headstone-detective/
 
 ## Contributing
 
-Know a free vital-records site for your province, state or country? Open an
-issue or a pull request adding it to `references/vital-records-sources.md`,
-with the address and what it covers.
+Ideas, fixes and new free records sources are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What's changed
+
+See [CHANGELOG.md](CHANGELOG.md) for what each release adds or fixes.
 
 ## Not affiliated
 
